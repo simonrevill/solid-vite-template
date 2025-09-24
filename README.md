@@ -4,7 +4,7 @@ Starter project template for Solid apps.
 
 Includes Vite bundler, TypeScript, Vitest, `jest-dom`, Stryker and Playwright with basic config already setup.
 
-GitHub workflows included for `vitest` developer tests and Playwright end-to-end test suites.
+GitHub workflows included for `vitest`, Stryker, and Playwright test suites.
 
 ## Scripts
 
